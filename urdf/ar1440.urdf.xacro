@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="ar1440">
+  <xacro:arg name="prefix" default=""/>
+  <xacro:include filename="$(find yaskawa_robot_description)/urdf/ar1440_macro.xacro"/>
+  <link name="world"/>
+  <xacro:ar1440 prefix="$(arg prefix)" parent="world">
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </xacro:ar1440>
+</robot>

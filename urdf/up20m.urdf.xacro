@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="up20m">
+  <xacro:arg name="prefix" default=""/>
+  <xacro:include filename="$(find yaskawa_robot_description)/urdf/up20m_macro.xacro"/>
+  <link name="world"/>
+  <xacro:up20m prefix="$(arg prefix)" parent="world">
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </xacro:up20m>
+</robot>

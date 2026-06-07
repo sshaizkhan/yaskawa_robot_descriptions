@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="mh50_35">
+  <xacro:arg name="prefix" default=""/>
+  <xacro:include filename="$(find yaskawa_robot_description)/urdf/mh50_35_macro.xacro"/>
+  <link name="world"/>
+  <xacro:mh50_35 prefix="$(arg prefix)" parent="world">
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </xacro:mh50_35>
+</robot>
