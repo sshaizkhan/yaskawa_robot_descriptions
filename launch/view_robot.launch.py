@@ -22,7 +22,7 @@ def generate_launch_description():
         " ", "prefix:=", prefix])}
     rviz = PathJoinSubstitution([FindPackageShare(pkg), "rviz", "view_robot.rviz"])
     return LaunchDescription([
-        DeclareLaunchArgument("description_package", default_value="yaskawa_robot_description"),
+        DeclareLaunchArgument("description_package", default_value="yaskawa_robot_descriptions"),
         DeclareLaunchArgument("model", description="model name (urdf/<model>.urdf.xacro)"),
         DeclareLaunchArgument("prefix", default_value=""),
         Node(package="robot_state_publisher", executable="robot_state_publisher",

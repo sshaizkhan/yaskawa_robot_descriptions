@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="mpl800ii">
   <xacro:arg name="prefix" default=""/>
-  <xacro:include filename="$(find yaskawa_robot_description)/urdf/mpl800ii_macro.xacro"/>
+  <xacro:include filename="$(find yaskawa_robot_descriptions)/urdf/mpl800ii_macro.xacro"/>
   <link name="world"/>
   <xacro:mpl800ii prefix="$(arg prefix)" parent="world">
     <origin xyz="0 0 0" rpy="0 0 0"/>

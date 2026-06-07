@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="up50n">
   <xacro:arg name="prefix" default=""/>
-  <xacro:include filename="$(find yaskawa_robot_description)/urdf/up50n_macro.xacro"/>
+  <xacro:include filename="$(find yaskawa_robot_descriptions)/urdf/up50n_macro.xacro"/>
   <link name="world"/>
   <xacro:up50n prefix="$(arg prefix)" parent="world">
     <origin xyz="0 0 0" rpy="0 0 0"/>

@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <package format="3">
-  <name>yaskawa_robot_description</name>
+  <name>yaskawa_robot_descriptions</name>
   <version>1.0.0</version>
   <description>RoboDK-derived URDF/xacro descriptions (geometry + kinematics).</description>
   <maintainer email="sshaizkhan@gmail.com">sshaizkhan</maintainer>
