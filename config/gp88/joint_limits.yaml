@@ -1,0 +1,38 @@
+# From motoman_gp88_support (radians, rad/s)
+joint_limits:
+  joint_1:
+    has_position_limits: true
+    min_position: -3.141593
+    max_position: 3.141593
+    has_velocity_limits: true
+    max_velocity: 2.9671
+  joint_2:
+    has_position_limits: true
+    min_position: -1.570796
+    max_position: 2.705260
+    has_velocity_limits: true
+    max_velocity: 2.4435
+  joint_3:
+    has_position_limits: true
+    min_position: -1.396263
+    max_position: 1.570796
+    has_velocity_limits: true
+    max_velocity: 2.7925
+  joint_4:
+    has_position_limits: true
+    min_position: -6.283185
+    max_position: 6.283185
+    has_velocity_limits: true
+    max_velocity: 4.0143
+  joint_5:
+    has_position_limits: true
+    min_position: -2.181662
+    max_position: 2.181662
+    has_velocity_limits: true
+    max_velocity: 4.0143
+  joint_6:
+    has_position_limits: true
+    min_position: -6.283185
+    max_position: 6.283185
+    has_velocity_limits: true
+    max_velocity: 6.1087
