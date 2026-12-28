@@ -1,0 +1,38 @@
+# From motoman_mh50_support (radians, rad/s)
+joint_limits:
+  joint_1:
+    has_position_limits: true
+    min_position: -3.141590
+    max_position: 3.141590
+    has_velocity_limits: true
+    max_velocity: 3.1410
+  joint_2:
+    has_position_limits: true
+    min_position: -1.570790
+    max_position: 2.356190
+    has_velocity_limits: true
+    max_velocity: 3.1030
+  joint_3:
+    has_position_limits: true
+    min_position: -1.396260
+    max_position: 3.595380
+    has_velocity_limits: true
+    max_velocity: 3.1060
+  joint_4:
+    has_position_limits: true
+    min_position: -6.283190
+    max_position: 6.283190
+    has_velocity_limits: true
+    max_velocity: 4.3630
+  joint_5:
+    has_position_limits: true
+    min_position: -2.181670
+    max_position: 2.181670
+    has_velocity_limits: true
+    max_velocity: 4.3630
+  joint_6:
+    has_position_limits: true
+    min_position: -6.283100
+    max_position: 6.283100
+    has_velocity_limits: true
+    max_velocity: 6.2830

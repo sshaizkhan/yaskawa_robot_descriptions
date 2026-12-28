@@ -1,0 +1,59 @@
+# The robots of this package, for the Robot Description Setup Assistant. The format is explained in
+# https://github.com/sshaizkhan/robot-description-setup-assistant/blob/master/docs/catalog.md
+#
+# Payload, reach, weight and repeatability are data sheet figures, for the most part looked up in
+# https://robodk.com/library. The reach was compared with the URDF. Unknown values are left out.
+catalog_version: 1
+brands:
+  yaskawa:
+    name: Yaskawa Motoman
+    website: https://www.motoman.com
+    repository: https://github.com/sshaizkhan/yaskawa_robot_descriptions
+    parts:
+      ar2010: {name: Yaskawa AR2010, axes: 6, payload_kg: 6, reach_mm: 2010, weight_kg: 260, repeatability_mm: 0.08}
+      es165: {name: Yaskawa ES165RD II, axes: 6, payload_kg: 165, reach_mm: 3140}
+      es200_120: {name: Yaskawa ES200RD II-120, axes: 6, payload_kg: 120, reach_mm: 4004}
+      gp110: {name: Yaskawa GP110, axes: 6, payload_kg: 110, reach_mm: 2236, weight_kg: 660, repeatability_mm: 0.03}
+      gp12: {name: Yaskawa GP12, axes: 6, payload_kg: 12, reach_mm: 1440, weight_kg: 150, repeatability_mm: 0.06}
+      gp165r: {name: Yaskawa GP165R, axes: 6, payload_kg: 165, reach_mm: 3140, weight_kg: 1760, repeatability_mm: 0.05}
+      gp180: {name: Yaskawa GP180, axes: 6, payload_kg: 180, reach_mm: 2702, weight_kg: 1020, repeatability_mm: 0.2}
+      gp180_120: {name: Yaskawa GP180-120, axes: 6, payload_kg: 120, reach_mm: 3058, weight_kg: 1090, repeatability_mm: 0.05}
+      gp200r: {name: Yaskawa GP200R, axes: 6, payload_kg: 200, reach_mm: 3140, weight_kg: 1830, repeatability_mm: 0.05}
+      gp20hl: {name: Yaskawa GP20HL, axes: 6, payload_kg: 20, reach_mm: 3124, weight_kg: 560, repeatability_mm: 0.07}
+      gp215: {name: Yaskawa GP215, axes: 6, payload_kg: 215, reach_mm: 2912}
+      gp225: {name: Yaskawa GP225, axes: 6, payload_kg: 225, reach_mm: 2702, repeatability_mm: 0.05}
+      gp25: {name: Yaskawa GP25, axes: 6, payload_kg: 25, reach_mm: 1730, weight_kg: 250, repeatability_mm: 0.06}
+      gp250: {name: Yaskawa GP250, axes: 6, payload_kg: 250, reach_mm: 2710, weight_kg: 1345, repeatability_mm: 0.05}
+      gp25_12: {name: Yaskawa GP25-12, axes: 6, payload_kg: 12, reach_mm: 2010, weight_kg: 260, repeatability_mm: 0.03}
+      gp25_20: {name: Yaskawa GP25-20, axes: 6, payload_kg: 20, reach_mm: 1802}
+      gp35l: {name: Yaskawa GP35L, axes: 6, payload_kg: 35, reach_mm: 2538, weight_kg: 600, repeatability_mm: 0.07}
+      gp4: {name: Yaskawa GP4, axes: 6, payload_kg: 4, reach_mm: 550, weight_kg: 28, repeatability_mm: 0.01}
+      gp50: {name: Yaskawa GP50, axes: 6, payload_kg: 50, reach_mm: 2061, weight_kg: 570, repeatability_mm: 0.07}
+      gp7: {name: Yaskawa GP7, axes: 6, payload_kg: 7, reach_mm: 927, weight_kg: 34, repeatability_mm: 0.03}
+      gp70l: {name: Yaskawa GP70L, axes: 6, payload_kg: 70, reach_mm: 2732, weight_kg: 650, repeatability_mm: 0.05}
+      gp8: {name: Yaskawa GP8, axes: 6, payload_kg: 8, reach_mm: 727, weight_kg: 32, repeatability_mm: 0.02}
+      gp88: {name: Yaskawa GP88, axes: 6, payload_kg: 88, reach_mm: 2236, weight_kg: 630, repeatability_mm: 0.03}
+      gp8l: {name: Yaskawa GP8L, axes: 6, payload_kg: 8, reach_mm: 1636}
+      hc10: {name: Yaskawa HC10, axes: 6, payload_kg: 10, reach_mm: 1200, weight_kg: 47, repeatability_mm: 0.1, collaborative: true}
+      hc10dt: {name: Yaskawa HC10DT, axes: 6, payload_kg: 10, reach_mm: 1200, collaborative: true}
+      hc10dt_b10: {name: Yaskawa HC10DT-B10, axes: 6, payload_kg: 10, reach_mm: 1200, collaborative: true}
+      hc10dtp: {name: Yaskawa HC10DTP, axes: 6, payload_kg: 10, reach_mm: 1200, weight_kg: 58, repeatability_mm: 0.05, collaborative: true}
+      hc20: {name: Yaskawa HC20, axes: 6, payload_kg: 20, reach_mm: 1700, collaborative: true}
+      hc20dtp: {name: Yaskawa HC20DTP, axes: 6, payload_kg: 20, reach_mm: 1700, weight_kg: 140, repeatability_mm: 0.05, collaborative: true}
+      hc30pl: {name: Yaskawa HC30PL, axes: 6, payload_kg: 30, reach_mm: 1700, collaborative: true}
+      ma2010: {name: Yaskawa MA2010, axes: 6, payload_kg: 6, reach_mm: 2010, weight_kg: 280, repeatability_mm: 0.08}
+      mh110: {name: Yaskawa MH110, axes: 6, payload_kg: 110, reach_mm: 2236}
+      mh12: {name: Yaskawa MH12, axes: 6, payload_kg: 12, reach_mm: 1440, weight_kg: 130, repeatability_mm: 0.08}
+      mh5: {name: Yaskawa MH5, axes: 6, payload_kg: 5, reach_mm: 706, weight_kg: 27, repeatability_mm: 0.02}
+      mh50: {name: Yaskawa MH50, axes: 6, payload_kg: 50, reach_mm: 2061, weight_kg: 550, repeatability_mm: 0.07}
+      mh5l: {name: Yaskawa MH5L, axes: 6, payload_kg: 5, reach_mm: 895}
+      motomini: {name: Yaskawa MotoMini, axes: 6, payload_kg: 0.5, reach_mm: 350, weight_kg: 7, repeatability_mm: 0.02}
+      mpx1950: {name: Yaskawa MPX1950, axes: 6, payload_kg: 7, reach_mm: 1450, weight_kg: 265, repeatability_mm: 0.15}
+      ms210: {name: Yaskawa MS210, axes: 6, payload_kg: 210, reach_mm: 2702}
+      sia10d: {name: Yaskawa SIA10D, axes: 7, payload_kg: 10, reach_mm: 720, weight_kg: 60, repeatability_mm: 0.1}
+      sia10f: {name: Yaskawa SIA10F, axes: 7, payload_kg: 10, reach_mm: 720}
+      sia20d: {name: Yaskawa SIA20D, axes: 7, payload_kg: 10, reach_mm: 910, weight_kg: 60, repeatability_mm: 0.1}
+      sia30d: {name: Yaskawa SIA30D, axes: 7, payload_kg: 30, reach_mm: 1485}
+      sia50d: {name: Yaskawa SIA50D, axes: 7, payload_kg: 50, reach_mm: 1630, weight_kg: 640, repeatability_mm: 0.1}
+      sia5d: {name: Yaskawa SIA5D, axes: 7, payload_kg: 5, reach_mm: 559}
+      up50n_35: {name: Yaskawa UP50N-35, axes: 6, payload_kg: 35, reach_mm: 2538}

@@ -1,0 +1,44 @@
+# From motoman_sia10f_support (radians, rad/s)
+joint_limits:
+  joint_1:
+    has_position_limits: true
+    min_position: -3.141500
+    max_position: 3.141500
+    has_velocity_limits: true
+    max_velocity: 2.9670
+  joint_2:
+    has_position_limits: true
+    min_position: -1.919800
+    max_position: 1.919800
+    has_velocity_limits: true
+    max_velocity: 2.9670
+  joint_3:
+    has_position_limits: true
+    min_position: -2.967000
+    max_position: 2.967000
+    has_velocity_limits: true
+    max_velocity: 2.9670
+  joint_4:
+    has_position_limits: true
+    min_position: -2.356100
+    max_position: 2.356100
+    has_velocity_limits: true
+    max_velocity: 2.9670
+  joint_5:
+    has_position_limits: true
+    min_position: -3.141500
+    max_position: 3.141500
+    has_velocity_limits: true
+    max_velocity: 3.4906
+  joint_6:
+    has_position_limits: true
+    min_position: -1.919800
+    max_position: 1.919800
+    has_velocity_limits: true
+    max_velocity: 3.4906
+  joint_7:
+    has_position_limits: true
+    min_position: -3.141500
+    max_position: 3.141500
+    has_velocity_limits: true
+    max_velocity: 6.9813

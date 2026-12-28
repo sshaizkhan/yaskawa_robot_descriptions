@@ -1,0 +1,44 @@
+# From motoman_sia5d_support (radians, rad/s)
+joint_limits:
+  joint_1:
+    has_position_limits: true
+    min_position: -3.141593
+    max_position: 3.141593
+    has_velocity_limits: true
+    max_velocity: 3.4907
+  joint_2:
+    has_position_limits: true
+    min_position: -1.919862
+    max_position: 1.919862
+    has_velocity_limits: true
+    max_velocity: 3.4907
+  joint_3:
+    has_position_limits: true
+    min_position: -2.967060
+    max_position: 2.967060
+    has_velocity_limits: true
+    max_velocity: 3.4907
+  joint_4:
+    has_position_limits: true
+    min_position: -1.570796
+    max_position: 2.007129
+    has_velocity_limits: true
+    max_velocity: 3.4907
+  joint_5:
+    has_position_limits: true
+    min_position: -1.570796
+    max_position: 1.570796
+    has_velocity_limits: true
+    max_velocity: 3.4907
+  joint_6:
+    has_position_limits: true
+    min_position: -1.919862
+    max_position: 1.919862
+    has_velocity_limits: true
+    max_velocity: 4.0143
+  joint_7:
+    has_position_limits: true
+    min_position: -1.570796
+    max_position: 1.570796
+    has_velocity_limits: true
+    max_velocity: 6.1087
